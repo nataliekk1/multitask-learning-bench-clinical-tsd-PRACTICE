@@ -96,3 +96,30 @@ ENV/
 # States of models
 keras_states/
 states/
+
+# MIMIC-IV and MEDS reproducibility project
+
+# Raw clinical data
+/data/
+/raw_data/
+/local_outputs/
+/mimic4_reproduction/results/
+/meds_reproduction/results/
+
+# Generated datasets and model artifacts
+*.csv.gz
+*.parquet
+*.pkl
+*.h5
+*.hdf5
+*.pt
+*.pth
+
+# Credentials and local environments
+.env
+.env.*
+credentials.json
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
